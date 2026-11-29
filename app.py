@@ -2,7 +2,7 @@ import os
 import requests
 import pandas as pd
 import streamlit as st
-from google import genai
+from google import generativeai
 
 # Page Config
 st.set_page_config(page_title="Urban Air Quality Assistant", page_icon="🌬️", layout="wide")
